@@ -1,0 +1,70 @@
+{
+  "applets": [{
+    "lastAccessTime": "2026-12-24T08:31:23.628325Z",
+    "firstAccessTime": "2026-12-24T07:36:52.750864Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "852f271a-b389-4e7a-ac66-afc528b18c47"
+      }
+    },
+    "name": "Analisis Ulangan Harian - Bentuk Uraian",
+    "description": "Dasbor interaktif untuk mengelola nilai ulangan harian bentuk uraian, menganalisis penguasaan per soal, rekapitulasi ketuntasan kelas, dan rekomendasi tindak lanjut remedial maupun pengayaan."
+  }, {
+    "lastAccessTime": "2026-12-24T05:44:09.972630Z",
+    "firstAccessTime": "2026-11-28T05:40:28.171595Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "62d8795d-2486-466e-8b26-86f56fc94037"
+      }
+    },
+    "name": "SISTEM APLIKASI ADMINISTRASI MAPEL SEJARAH",
+    "description": "Mencatat dan mendokumentasikan Jurnal pembelajaran, pengelolaan nilai dan daftar kehadiran murid"
+  }, {
+    "lastAccessTime": "2026-12-23T08:03:17.600059Z",
+    "firstAccessTime": "2026-12-23T07:21:14.381061Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "b9dbc4bf-31f6-43c7-9fde-77637920211b"
+      }
+    },
+    "name": "BPD Desa Seppong",
+    "description": "Dashboard tata kelola dan pelaksanaan Tupoksi Badan Permusyawaratan Desa (BPD) Desa Seppong, Kecamatan Belopa Utara, Kabupaten Luwu, Sulawesi Selatan."
+  }, {
+    "lastAccessTime": "2026-12-23T07:00:22.243888Z",
+    "firstAccessTime": "2026-12-21T18:16:49.564565Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "26faa2bf-b7b7-4cd8-bdb9-64cd5caff726"
+      }
+    },
+    "name": "Jurnal Mengajar Genap — SMAN 2 Toraja Utara",
+    "description": "Aplikasi jurnal mengajar guru Semester Genap untuk SMAN 2 Toraja Utara dengan tema dinamis per tab, pengurutan kelas alfabetis alami, template otomatis Mg 1–10, penyimpanan lokal dengan sinkronisasi lintas tab, ekspor/pulih CSV \u0026 JSON, dan lembar pengesahan siap cetak.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-11-20T12:17:34.663387Z",
+    "firstAccessTime": "2026-11-20T12:17:34.663387Z",
+    "source": {
+      "sourceType": "BUNDLED",
+      "bundled": {
+        "id": "audio-storybooks-managed-agent"
+      }
+    },
+    "name": "Narrated Storybook Maker (Template)",
+    "description": "An autonomous illustrated storybook \u0026 dramatized classic audiobook studio powered by the Gemini Managed Agent and the Gemini API CLI across the Gemini model catalog."
+  }, {
+    "lastAccessTime": "2026-11-13T21:05:47.583869Z",
+    "firstAccessTime": "2026-11-13T21:05:47.583869Z",
+    "source": {
+      "sourceType": "BUNDLED",
+      "bundled": {
+        "id": "isometric-town-builder"
+      }
+    },
+    "name": "Isometric Town Builder",
+    "description": "Expansive full-view 2:1 dimetric isometric town builder studio with pan, zoom, 16x16 and 22x22 multi-biome grids, and 256 pixel art tiles."
+  }]
+}
